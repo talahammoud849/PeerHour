@@ -1,0 +1,35 @@
+name: peerhour
+description: Peer study and tutoring slot reservations. CSCI 410 Project 2.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # calls the PHP API
+  http: ^1.2.0
+  # keeps the session token on the phone in encrypted form
+  encrypted_shared_preferences: ^3.0.1
+  # shows the reminder one hour before a session
+  flutter_local_notifications: '>=20.0.0 <23.0.0'
+  timezone: '>=0.10.0 <0.12.0'
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: '>=5.0.0 <7.0.0'
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Schibsted Grotesk
+      fonts:
+        - asset: assets/fonts/SchibstedGrotesk-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/SchibstedGrotesk-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/SchibstedGrotesk-ExtraBold.ttf
+          weight: 800

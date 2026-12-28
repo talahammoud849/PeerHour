@@ -1,0 +1,10 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Flutter 3.50 marks package:flutter/material.dart as deprecated, but it
+    # still works. The course material uses it, so the app does too.
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
+    - android/**

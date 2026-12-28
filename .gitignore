@@ -1,0 +1,6 @@
+# database and email passwords
+api/includes/config.local.php
+.env
+
+.DS_Store
+.idea/
